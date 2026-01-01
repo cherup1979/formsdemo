@@ -1,5 +1,9 @@
 mountpoints:
+<<<<<<< HEAD
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
+=======
+  /: https://author-p12345-e67890.adobeaemcloud.com/bin/franklin.delivery/cherup1979/formsdemo/main
+>>>>>>> 8e7d0f2 (Added forms demo codebase)
